@@ -1,4 +1,4 @@
-# Bioinformatics practice projects
+# Computational biology practice projects
 
 ## OASIS Exploratory Analysis (`Oasis_Exploratory_Analysis_Project.py`)
 This looks at adults 60 and older in the OASIS-1 cross-sectional data, comparing normalized brain volume and MMSE scores between people with and without dementia (CDR above 0, including very mild cases).
