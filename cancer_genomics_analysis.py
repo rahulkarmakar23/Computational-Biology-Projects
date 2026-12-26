@@ -2,7 +2,6 @@ import pandas as pd
 import numpy as np
 import seaborn as sns
 import matplotlib.pyplot as plt
-import statsmodels.api as sm
 import sklearn
 
 print("All libraries loaded successfully!")
@@ -14,7 +13,7 @@ print(os.getcwd())
 
 df = pd.read_csv("TCGA_dataset.tsv", sep="\t")
 
-display(df.head())
+print(df.head())
 
 print(df.shape)
 
@@ -23,19 +22,8 @@ df.columns.tolist()[:15]
 df.info()
 
 
-import os
-
-folder = os.path.expanduser("~/cancer_genomics")
-print(os.listdir(folder))
-
-
-df = pd.read_csv(os.path.join(folder, "TCGA_dataset.tsv"),
-    sep="\t"
-)
-
-
 print(df.shape)
-display(df.head())
+print(df.head())
 print(df.info())
 
 
@@ -52,7 +40,7 @@ print(df["sample"].str.split("-").str[3].value_counts())
 
 # Summary statistics for gene expression
 print("\nGene expression statistics:")
-display(df[["BRCA1", "ERBB2"]].describe())
+print(df[["BRCA1", "ERBB2"]].describe())
 
 
 # Remove the duplicate sample ID column
