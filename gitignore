@@ -1,0 +1,63 @@
+# ---------------------------------------------------------
+# Data files (never upload these)
+# OASIS has a data use agreement; TCGA files are large.
+# Link to the sources in the README instead.
+# ---------------------------------------------------------
+data/
+neuroinformatics/data/
+*.csv
+*.tsv
+*.gz
+*.zip
+
+# Brain images and generated outputs
+# (brain_mask.nii.gz is created by MRI_Brain_Image.py)
+*.nii
+*.nii.gz
+*.mgz
+*.dcm
+
+# ---------------------------------------------------------
+# Jupyter / notebook exports
+# ---------------------------------------------------------
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ---------------------------------------------------------
+# Python
+# ---------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# ---------------------------------------------------------
+# Downloaded dataset caches (nilearn can create these)
+# ---------------------------------------------------------
+nilearn_data/
+
+# ---------------------------------------------------------
+# Plots saved by scripts (remove these lines if you want to
+# show your figures in the repo)
+# ---------------------------------------------------------
+# *.png
+
+# ---------------------------------------------------------
+# Secrets / local config
+# ---------------------------------------------------------
+.env
+*.key
+
+# ---------------------------------------------------------
+# OS and editor files
+# ---------------------------------------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
