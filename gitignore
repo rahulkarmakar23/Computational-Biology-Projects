@@ -1,0 +1,22 @@
+# ===== DATA FILES (never upload these) =====
+# OASIS and TCGA data stay on your computer
+data/
+neuroinformatics/data/
+*.csv
+*.tsv
+*.gz
+
+# ===== BRAIN IMAGES =====
+# Includes brain_mask.nii.gz, which your MRI script creates
+*.nii
+*.nii.gz
+
+# ===== PYTHON AND JUPYTER CLUTTER =====
+__pycache__/
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# ===== COMPUTER JUNK =====
+.DS_Store
+Thumbs.db
